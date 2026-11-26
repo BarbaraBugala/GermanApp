@@ -1,4 +1,4 @@
-const CACHE = 'german-v2';   // bump this when you change app files
+const CACHE = 'german-v3';   // bump this when you change app files
 const FILES = ['./', 'index.html', 'app.js', 'sentences.json', 'manifest.json', 'icon.svg'];
 
 self.addEventListener('install', e => {
