@@ -1,0 +1,9 @@
+{
+  "name": "Deutsch",
+  "short_name": "Deutsch",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef1f4",
+  "theme_color": "#2f5d8a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

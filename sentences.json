@@ -1,0 +1,24 @@
+[
+  { "id": 1, "dir": "en", "pairs": [{ "en": "I have been learning German for two years.", "de": "Ich lerne seit zwei Jahren Deutsch." }] },
+  { "id": 2, "dir": "en", "pairs": [{ "en": "Could you tell me where the train station is?", "de": "Könntest du mir sagen, wo der Bahnhof ist?" }] },
+  { "id": 3, "dir": "en", "pairs": [{ "en": "I didn't come because I was sick.", "de": "Ich bin nicht gekommen, weil ich krank war." }] },
+  { "id": 4, "dir": "en", "pairs": [{ "en": "If it rains tomorrow, we will stay at home.", "de": "Wenn es morgen regnet, bleiben wir zu Hause." }] },
+  { "id": 5, "dir": "en", "pairs": [{ "en": "She asked me whether I wanted to come along.", "de": "Sie hat mich gefragt, ob ich mitkommen möchte." }] },
+  { "id": 6, "dir": "en", "pairs": [{ "en": "I'm looking forward to the weekend.", "de": "Ich freue mich auf das Wochenende." }] },
+  { "id": 7, "dir": "en", "pairs": [{ "en": "He forgot to switch off the light.", "de": "Er hat vergessen, das Licht auszuschalten." }] },
+  { "id": 8, "dir": "en", "pairs": [{ "en": "The train was delayed, so I arrived late.", "de": "Der Zug hatte Verspätung, deshalb bin ich zu spät angekommen." }] },
+  { "id": 9, "dir": "en", "pairs": [{ "en": "I'm interested in the new project.", "de": "Ich interessiere mich für das neue Projekt." }] },
+  { "id": 10, "dir": "en", "pairs": [{ "en": "While I was cooking, the phone rang.", "de": "Während ich gekocht habe, hat das Telefon geklingelt." }] },
+  { "id": 11, "dir": "de", "pairs": [
+    { "de": "Gestern bin ich mit dem Zug nach Salzburg gefahren.", "en": "Yesterday I took the train to Salzburg." },
+    { "de": "Weil es geregnet hat, habe ich zuerst ein Café besucht.", "en": "Because it was raining, I first visited a café." },
+    { "de": "Danach habe ich mir die Altstadt angeschaut und ein paar Souvenirs gekauft.", "en": "Afterwards I looked at the old town and bought a few souvenirs." },
+    { "de": "Am Abend war ich müde, aber sehr glücklich.", "en": "In the evening I was tired but very happy." }
+  ] },
+  { "id": 12, "dir": "de", "pairs": [
+    { "de": "Seit einem Monat wohne ich in einer neuen Wohnung.", "en": "I've been living in a new apartment for a month." },
+    { "de": "Sie ist kleiner als meine alte, aber sie liegt direkt neben der U-Bahn.", "en": "It's smaller than my old one, but it's right next to the subway." },
+    { "de": "Ich muss noch ein paar Möbel kaufen, damit es gemütlicher wird.", "en": "I still have to buy some furniture so that it becomes cozier." }
+  ] },
+  { "id": 13, "dir": "de", "pairs": [{ "de": "Ich hätte gern einen Tisch für zwei Personen.", "en": "I would like a table for two people." }] }
+]

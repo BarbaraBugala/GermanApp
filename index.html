@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f5d8a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<title>Deutsch</title>
+<style>
+  :root {
+    --bg: #eef1f4; --card: #ffffff; --ink: #1d2733; --muted: #6b7785;
+    --accent: #2f5d8a; --good: #2e7d5b; --bad: #b4443c; --line: #d5dce3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14191f; --card: #1d242c; --ink: #e6ebf0; --muted: #8b97a4;
+            --accent: #7ba7d1; --good: #5cb88f; --bad: #e07a70; --line: #2f3944; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: system-ui, sans-serif; min-height: 100vh; }
+  main { max-width: 640px; margin: 0 auto; padding: 20px 16px 40px; }
+  #stats { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+  #badge { display: none; background: var(--accent); color: var(--bg);
+           font-size: 13px; padding: 2px 10px; border-radius: 99px; margin-bottom: 10px; }
+  #card { background: var(--card); border: 1px solid var(--line);
+          border-radius: 12px; padding: 20px; }
+  .pair { padding: 10px 0; cursor: pointer; }
+  .pair + .pair { border-top: 1px solid var(--line); }
+  .prompt { font-family: Georgia, serif; font-size: 21px; line-height: 1.45; }
+  .answer { font-family: Georgia, serif; font-size: 19px; line-height: 1.45;
+            color: var(--accent); margin-top: 6px; display: none; }
+  .pair.open .answer { display: block; }
+  #hint { color: var(--muted); font-size: 13px; margin-top: 12px; }
+  .row { display: flex; gap: 12px; margin-top: 16px; }
+  button { flex: 1; font-size: 17px; padding: 14px; border-radius: 10px;
+           border: 0; color: #fff; cursor: pointer; }
+  #reveal { background: var(--accent); }
+  #good { background: var(--good); }
+  #bad  { background: var(--bad); }
+  button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  #rate { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div id="stats"></div>
+  <div id="badge">Reminder</div>
+  <div id="card"></div>
+  <div id="hint">Tap a German sentence to see its English translation.</div>
+  <div class="row" id="revealRow"><button id="reveal">Show translation</button></div>
+  <div class="row" id="rate">
+    <button id="bad">Incorrect</button>
+    <button id="good">Correct</button>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
